@@ -76,7 +76,7 @@ image:
 ```
 ### SmartyPants Titles
 
-Titles will be processed using [Jekyll's `smartify` filter](https://jekyllrb.com/docs/templates/). This will use SmartyPants to translate plain ASCII punctuation into "smart" typographic punctuation. This will not render or strip any Markdown you may be using in a page title.
+Titles will be processed using [Bridgetown's `smartify` filter](https://www.bridgetownrb.com/docs/liquid/filters). This will use SmartyPants to translate plain ASCII punctuation into "smart" typographic punctuation. This will not render or strip any Markdown you may be using in a page title.
 
 ### Setting customized Canonical URL
 
@@ -85,12 +85,12 @@ E.g., you have the following in the page's front matter:
 ```yml
 layout: post
 title: Title of Your Post
-canonical_url: 'https://github.com/jekyll/jekyll-seo-tag/'
+canonical_url: 'https://github.com/bridgetownrb/bridgetown-seo-tag/'
 ```
 
 Which will generate canonical_url with specified link in canonical_url.
 ```html
-<link rel="canonical" href="https://github.com/jekyll/jekyll-seo-tag/" />
+<link rel="canonical" href="https://github.com/bridgetownrb/bridgetown-seo-tag/" />
 ```
 
 If no canonical_url option was specified, then uses page url for generating canonical_url.
